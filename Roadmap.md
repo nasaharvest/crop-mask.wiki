@@ -2,7 +2,7 @@ This roadmap provides the basic requirements for versions of the crop map genera
 
 ## Internal user V1
 
-**Primary need**: quickly generate a map in country X for year Y
+**Primary need**: Quickly generate a map in country X for year Y
 
 **Release**: Ongoing
 
