@@ -1,5 +1,8 @@
-## Target
+The purpose of this page is to identify an appropriate evaluation metric for the crop-mask project.
 
+It is roughly based on Andrew Ng's course on [Structuring ML Projects](https://www.coursera.org/learn/machine-learning-projects)
+
+# Identifying the goal
 #### What is the goal of this project?
 Produce high quality crop masks.
 
@@ -17,6 +20,8 @@ A crop-mask where most crop and non-crop pixels are correctly identified.
 - Forecast vegetation trends
 - Reveal change in planted area
 
+
+# How do we know we are doing well?
 #### How do we measure the quality of a crop mask?
 We can approximate the quality of a crop mask by:
 1. Obtaining ground truth data for a sample of pixels in the region of interest
@@ -80,4 +85,5 @@ We'll consider several prediction scenarios to decide on an appropriate metric. 
 
     A model that predicts most crop correctly and most non-crop correctly is a decent model.
 
-**Conclusion**: Given a representative dataset, the F1-score is the only metric which is consistent with our understanding of what a good crop mask is.
+**Conclusion**: 
+Given a representative dataset, the F1-score is the only metric which is consistent with our understanding of what a good crop mask is.
