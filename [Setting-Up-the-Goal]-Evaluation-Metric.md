@@ -1,4 +1,4 @@
-The purpose of this page is to identify an appropriate evaluation metric for the crop-mask project.
+The purpose of this page is to identify the goal and an appropriate evaluation metric for the crop-mask project.
 
 It is roughly based on Andrew Ng's course on [Structuring ML Projects](https://www.coursera.org/learn/machine-learning-projects)
 
