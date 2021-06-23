@@ -87,3 +87,7 @@ We'll consider several prediction scenarios to decide on an appropriate metric. 
 
 **Conclusion**: 
 Given a representative dataset, the F1-score is the only metric which is consistent with our understanding of what a good crop mask is.
+
+# Exact Goal Definition
+Given the above, the goal can be exactly defined as:
+Generate crop masks using a model given that the model achieves an F1-score of at least X (to be filled in) on a hold out validation set of at least size Y (to be filled in).
