@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Github
 - [ ] [Introduction to Github](https://github.com/skills/introduction-to-github) tutorial [<1hr]
 - [ ] [Review Pull Requests](https://github.com/skills/review-pull-requests) tutorial [<30min]
