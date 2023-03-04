@@ -1,5 +1,3 @@
-# Raw Crop/Non-Crop Labels  ➡️ ML-Ready Dataset
-
 The following instructions show how to transform raw crop/non-crop labels into a ML (machine learning)-ready Earth observation dataset. 
 This dataset can then be used for machine learning model training or evaluation.
 
