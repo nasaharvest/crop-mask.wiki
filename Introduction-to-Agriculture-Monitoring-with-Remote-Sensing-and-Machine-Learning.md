@@ -25,6 +25,6 @@ This diagram summarizes key steps in developing and utilizing AI and EO products
 
 <b id="f2">2</b> : Nakalembe, Catherine, et al. "A review of satellite-based global agricultural monitoring systems available for Africa." Global Food Security 29 (2021): 100543.
 
-(https://www.sciencedirect.com/topics/earth-and-planetary-sciences/evapotranspiration) ([Whitcraft et al., 2019]
+<b id="f3">3</b> :  (https://www.sciencedirect.com/topics/earth-and-planetary-sciences/evapotranspiration) ([Whitcraft et al., 2019]
 
- ([GEOGLAM, 2019](https://www.sciencedirect.com/science/article/pii/S2211912421000523#b19))
+ <b id="f4">4</b> : ([GEOGLAM, 2019](https://www.sciencedirect.com/science/article/pii/S2211912421000523#b19))
