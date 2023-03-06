@@ -4,5 +4,6 @@ This page aims to give a brief overview of how EO data are used for agricultural
 
 
 
-<b id="f1">1</b> : Becker-Reshef2020Strengthening 
+<b id="f1">1</b> : Becker-Reshef2020Strengthening
+
 <b id="f1">2</b> : Nakalembe2021b_ReviewEOsys
