@@ -19,6 +19,7 @@ Once generated, an accurate crop mask can be used for a wide range of agricultur
 1. Navigate to the project link you have been given
 
 Your screen should look similar to the image below.
+
 ![CEO Example](https://user-images.githubusercontent.com/124819700/223754203-147d8385-8e59-49a2-b410-15847346f8a0.png)
 
 
