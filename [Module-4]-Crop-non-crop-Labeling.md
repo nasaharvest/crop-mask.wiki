@@ -4,7 +4,8 @@
 ## Why are crop/non-crop labels needed?
 Many satellite-based analyses rely on ground-truth or photo-interpreted reference data for calibrating and evaluating models and map-based estimates. 
 
-![Label Reference](https://keep.google.com/u/1/media/v2/1g5DvEPddD2yI1UtJ5IIEQkzKFWS-3Z4kv4HEQR_euzMOAb940BACHCknzoPG4g/1M8kjIRy-c9V83rs8IJS3xf-0BeCSOaW-6r5225Pkf-xXUd5-1V1-frE_ria7iA?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp)
+![reference label](https://user-images.githubusercontent.com/124819700/223751807-04b6f115-f3b5-4eea-af9d-99afaf24c0f5.png)
+
 
 Once generated, an accurate crop mask can be used for a wide range of agriculture and food security analysis and decisions. For example estimating land use change and generating a crop type map.
 
