@@ -13,5 +13,8 @@ Once generated, an accurate crop mask can be used for a wide range of agricultur
 
 
 ## Common issues
-...
+Here are some tips for troubleshooting if you run into issues with these instructions:
+1. CEO recently added an Update Imagery button that you need to click whenever you change the Sentinel-2 year or month. Make sure you click this after you move the slider.
+1. Sometimes Sentinel-2 will just show a white screen - this could mean it is taking a while to load or the scene is completely cloudy. Try choosing a different month or panning/zooming to trigger a re-load. You can also try switching to PlanetScope or Mapbox then switching back to Sentinel-2.
+
 
