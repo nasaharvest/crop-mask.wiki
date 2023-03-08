@@ -23,12 +23,34 @@ Your screen should look similar to the image below.
 
 ![CEO Example](https://user-images.githubusercontent.com/124819700/223754203-147d8385-8e59-49a2-b410-15847346f8a0.png)
 
+### Every time you open CEO to label 
+To make sure you have the correct settings, go through the following steps each time you go to CEO to label points.
+1. Under Imagery Options in the right panel, select Sentinel-2 - this will be your default image source for labeling. Other sources (Planet Monthly Mosaics and Mapbox) will be used as needed.
+1. Move the Year slider to the year of your project (e.g., for 2020 Ethiopia Tigray, move it to 2020). This is important since the land cover may change from year to year!
+1. Move the month slider to a relevant month within the growing season for your project (e.g., for China, move it to something in the range June-October). 
+1. Click the Go to first plot button
+
+![CEO Example 2](https://user-images.githubusercontent.com/124819700/223755592-f203289a-be15-4fff-ba54-7e02d5deaffb.png)
 
 ## Examples
 ### Cropland in Ethiopia
+Crop calendars specify the months when crops are at key growth stages based on region and crop type.
+The growing season for most crops in Ethiopia is around June to October. 
+
+Planted fields should look green during these months with fields being cleared for planting/from harvesting in the months before/after.
+
+![Ethiopia Crop Calendar](https://user-images.githubusercontent.com/124819700/223755397-88de3fcc-a8e5-488b-a03d-e00bda589caa.png)
+
 
 
 ### Cropland in Sudan
+Crop calendars specify the months when crops are at key growth stages based on region and crop type.
+The growing season for most crops in Ethiopia is around August to October. 
+Planted fields should look green during these months with fields being cleared for planting/from harvesting in the months before/after.
+
+![Sudan Crop Calendar](https://user-images.githubusercontent.com/124819700/223755321-46cfe901-9f2d-4cc7-9b60-426d56eb9bc9.png)
+
+
 
 ## Common issues
 Here are some tips for troubleshooting if you run into issues with these instructions:
