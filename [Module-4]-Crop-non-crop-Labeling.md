@@ -12,6 +12,7 @@ Once generated, an accurate crop mask can be used for a wide range of agricultur
 
 
 ## How are crop/non-crop labels generated?
+### Getting Started
 1. Go to [collect.earth](https://collect.earth/) in your browser (e.g., Google Chrome)
 1. Click the Login/Register button in the upper right
 1. Create an account or log in with an existing account
@@ -23,6 +24,11 @@ Your screen should look similar to the image below.
 ![CEO Example](https://user-images.githubusercontent.com/124819700/223754203-147d8385-8e59-49a2-b410-15847346f8a0.png)
 
 
+## Examples
+### Cropland in Ethiopia
+
+
+### Cropland in Sudan
 
 ## Common issues
 Here are some tips for troubleshooting if you run into issues with these instructions:
