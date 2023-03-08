@@ -25,12 +25,27 @@ Your screen should look similar to the image below.
 
 ### Every time you open CEO to label 
 To make sure you have the correct settings, go through the following steps each time you go to CEO to label points.
-1. Under Imagery Options in the right panel, select Sentinel-2 - this will be your default image source for labeling. Other sources (Planet Monthly Mosaics and Mapbox) will be used as needed.
-1. Move the Year slider to the year of your project (e.g., for 2020 Ethiopia Tigray, move it to 2020). This is important since the land cover may change from year to year!
+1. Under Imagery Options in the right panel, select **Sentinel-2** - this will be your default image source for labeling. Other sources (Planet Monthly Mosaics and Mapbox) will be used as needed.
+1. Move the Year slider to the year of your project (e.g., for 2020 Ethiopia Tigray, move it to 2020). **This is important since the land cover may change from year to year!**
 1. Move the month slider to a relevant month within the growing season for your project (e.g., for China, move it to something in the range June-October). 
-1. Click the Go to first plot button
+1. Click the **Go to first plot** button
 
 ![CEO Example 2](https://user-images.githubusercontent.com/124819700/223755592-f203289a-be15-4fff-ba54-7e02d5deaffb.png)
+
+### Labeling Points
+When you first go to a point, the window will be zoomed to the bounds of a 1 km2 box around the point to label (yellow box). Your task is to label the **point**, not the bounding box. You may need to zoom out until you can see the relevant context for the point.
+
+![CEO Example 3](https://user-images.githubusercontent.com/124819700/223854733-4aa2dca5-e04a-4c2b-8770-5ab429b917fb.png)
+
+The default visualization selected for Sentinel-2 imagery is “Agriculture”, which is a combination of bands (SWIR, NIR, and blue) to emphasize crops. 
+Growing/healthy crops will usually appear as bright green while fallow fields or bare soil will look brown/orange.
+
+![CEO Example 4](https://user-images.githubusercontent.com/124819700/223855093-4b48e062-6b0b-4775-87ba-745f7cb44f00.png)
+
+You can select other band combinations to visualize the Sentinel-2 imagery from the Band Combination drop-down. 
+For example, True Color (red, green, blue) is shown here.
+
+![CEO Example 5](https://user-images.githubusercontent.com/124819700/223855229-72f5359c-55b7-4ac7-9099-ebbd20dc99e5.png)
 
 ## Examples
 ### Cropland in Ethiopia
