@@ -1,5 +1,5 @@
 ## What are crop/non-crop labels?
-...
+Labeled images help train and validate the Street2Sat Machine Learning model used to create large datasets. The crowdsourcing process of labeling field-level images as either cropland and non-cropland provides needed data for the AI and ML models to produce accurate crop maps. 
 
 ## Why are crop/non-crop labels needed?
 Many satellite-based analyses rely on ground-truth or photo-interpreted reference data for calibrating and evaluating models and map-based estimates. 
