@@ -12,7 +12,15 @@ Once generated, an accurate crop mask can be used for a wide range of agricultur
 
 
 ## How are crop/non-crop labels generated?
-...
+1. Go to [collect.earth](https://collect.earth/) in your browser (e.g., Google Chrome)
+1. Click the Login/Register button in the upper right
+1. Create an account or log in with an existing account
+1. Send Ivan ([izvonkov@umd.edu](mailto:izvonkov@umd.edu)) the email you used for your account so you can be added to the NASA Harvest organization.
+1. Navigate to the project link you have been given
+
+Your screen should look similar to the image below.
+![CEO Example](https://user-images.githubusercontent.com/124819700/223754203-147d8385-8e59-49a2-b410-15847346f8a0.png)
+
 
 
 ## Common issues
