@@ -4,7 +4,7 @@ Once the crop mask for the region of interest meets the metric condition of grea
 This technique, in contrast to active learning, necessitates human intervention to opportunistically spot misclassified locations on the predicted map. With this strategy, the labelers are free to make use of their extensive domain expertise to determine which points need to be corrected. The labeled data are fed into the data pipeline to retrain the model.
 
 **Prerequisite**
-* Crop mask map
+* Crop mask
 * Image interpretation
 
 ## The Corrective Labeling App
