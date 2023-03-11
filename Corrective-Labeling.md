@@ -5,7 +5,7 @@ This technique, in contrast to active learning, necessitates human intervention 
 
 **Prerequisite**
 * Crop mask
-* Image interpretation
+* Image interpretation skills
 
 ## The Corrective Labeling App
 The Corrective Labeling App was developed in Google Earth Engine to facilitate the collection of additional labels. Labelers have access to a synchronized view of the crop mask and the high-resolution satellite imagery which enhances the understanding of the landscape and physical features on the ground.
