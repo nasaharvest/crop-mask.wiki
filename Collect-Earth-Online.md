@@ -25,9 +25,8 @@ Prerequisite:
 ![CEO_register](https://user-images.githubusercontent.com/110104000/224660931-20cc53ad-9d3f-43ae-b537-5a1494eae569.png)
 
 ## Creating An Institution Account
-Collect Earth Online allows multiple users to work on specific projects as a group or institution and this facilitates the collection of training data or labels. 
+Collect Earth Online allows multiple users to work on specific projects as a group or institution and this facilitates the collection of training data or labels. You can create an institutional project by following the instructions below:
 
-## Setup 
 1. [Login to CEO](https://www.collect.earth/). 
 2. Select the "Create New Institution" tab as shown in the image below:
 
