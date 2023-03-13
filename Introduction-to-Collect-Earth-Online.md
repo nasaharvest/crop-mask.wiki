@@ -1,5 +1,3 @@
-## Introduction to Collect Earth Online
-
 Collect Earth Online (CEO) is a free, open-source system for viewing and interpreting high-resolution satellite imagery. This platform allows users to efficiently collect up-to-date information about their environment and observe changes over time. CEO was developed by SERVIR and the Food and Agriculture Organization (FAO) of the United Nations. Datasets available on this platform include MapBox, Sentinel-2, and Planetscope satellite imagery.
 
 ![CEO](https://user-images.githubusercontent.com/110104000/224660400-e909d28a-0bfb-4167-a4ed-905f2b00a263.png)
