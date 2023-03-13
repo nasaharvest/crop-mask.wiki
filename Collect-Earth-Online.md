@@ -3,6 +3,9 @@ Collect Earth Online (CEO) is a free, open-source system for viewing and interpr
 
 ![CEO](https://user-images.githubusercontent.com/110104000/224660400-e909d28a-0bfb-4167-a4ed-905f2b00a263.png)
 
+Prerequisite: 
+* Satellite image intepretation
+
 ## Setting Up A New CEO Account
 1. Navigate to the [CEO Home Page](https://app.collect.earth/) on your browser
 2. On the upper right corner of the page, click on the **Login/Register** tab 
@@ -37,9 +40,6 @@ Collect Earth Online allows multiple users to work on specific projects as a gro
 ![login](https://user-images.githubusercontent.com/110104000/224675141-86a315fa-545b-4922-b693-1e86ee297f91.png)
 
 ## Creating a CEO Project
-
-Prerequisite: 
-* Satellite image intepretation
 
 Follow these instructions to [Generate A New CEO Project](https://colab.research.google.com/github/nasaharvest/crop-mask/blob/master/notebooks/random_sample_from_shapefile_ceo.ipynb#scrollTo=377c9406)
 
