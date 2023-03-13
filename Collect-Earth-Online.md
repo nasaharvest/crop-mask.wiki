@@ -50,7 +50,7 @@ Collect Earth Online allows multiple users to work on specific projects as a gro
 
 ## Creating a CEO Project
 
-Follow these instructions to [Generate A New CEO Project](https://colab.research.google.com/github/nasaharvest/crop-mask/blob/master/notebooks/random_sample_from_shapefile_ceo.ipynb#scrollTo=377c9406)
+Follow these instructions to [Generate A New CEO Project](https://colab.research.google.com/drive/1EU14O0x4nWVYowLTLnnkTtY5-MeBOtwx)
 
 ## More Resources on CEO
 Check out this link for more [CEO tutorials](https://www.collect.earth/ceo-guides/)
