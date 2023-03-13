@@ -39,10 +39,9 @@ Collect Earth Online allows multiple users to work on specific projects as a gro
 ## Creating a CEO Project
 
 Prerequisite: 
-* VSCode
 * Satellite image intepretation
 
-Follow these instructions to [Generate A New CEO Project](https://github.com/nasaharvest/crop-mask/blob/master/notebooks/random_sample_from_shapefile_ceo.ipynb)
+Follow these instructions to [Generate A New CEO Project](https://colab.research.google.com/github/nasaharvest/crop-mask/blob/master/notebooks/random_sample_from_shapefile_ceo.ipynb#scrollTo=377c9406)
 
 ## More Resources on CEO
 Check out this link for more [CEO tutorials](https://www.collect.earth/ceo-guides/)
