@@ -16,7 +16,7 @@ Once generated, an accurate crop mask can be used for a wide range of agricultur
 1. Go to [collect.earth](https://collect.earth/) in your browser (e.g., Google Chrome)
 1. Click the Login/Register button in the upper right
 1. Create an account or log in with an existing account
-1. Request access to Collect Earth Online and set up account. 
+1. Request access to Collect Earth Online. 
 1. Navigate to the project link you have been given
 
 Your screen should look similar to the image below.
