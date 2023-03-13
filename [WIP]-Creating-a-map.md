@@ -36,7 +36,7 @@ data_paths:
 ### 2. Inference configuration
 #### 2.1. Defining region of interest using a square or rectangle bounding box (bbox).
 An easy way to define a region to its map is using bbox (either square or rectangle) as required in the inference widget.
-You can get a bbox (i.e. lat, lon or min_lat, min_lon, max_lat and max_lon) using [bboxfinder.com](http://bboxfinder.com/). Make sure you 
+You can get a bbox (i.e. lat, lon or min_lat, min_lon, max_lat and max_lon) using [bboxfinder.com](http://bboxfinder.com/). 
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/20906703/224814810-675df22a-7dc4-410d-a453-bcdde6224d5a.png">
 
 #### 2.2. Earth Engine task manager
