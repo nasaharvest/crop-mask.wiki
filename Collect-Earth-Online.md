@@ -23,6 +23,9 @@ Collect Earth Online (CEO) is a free, open-source system for viewing and interpr
 
 ## Creating An Institution Account
 
+
+
+
 ## Joining An Institution
 Collect Earth Online allows multiple users to work on specific projects as a group or institution and this facilitates the collection of training data or labels. 
 
@@ -35,7 +38,9 @@ Collect Earth Online allows multiple users to work on specific projects as a gro
 
 ## Creating a CEO Project
 
-Prerequisite: VSCode
+Prerequisite: 
+* VSCode
+* Satellite image intepretation
 
 Follow these instructions to [Generate A New CEO Project](https://github.com/nasaharvest/crop-mask/blob/master/notebooks/random_sample_from_shapefile_ceo.ipynb)
 
