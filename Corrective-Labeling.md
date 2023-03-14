@@ -28,8 +28,12 @@ The image reveals a built-up area on the Sentinel-2 image that was predicted as 
 This non-crop area as highlighted in the Sentinel-2 image was predicted as cropland in the crop mask
 
 ## Instructions
-Here is the link to the App with detailed instructions on how to use the
-[Corrective Labeling App](https://aasareansah.users.earthengine.app/view/corrective-labeling-appdemo)
+Link to the App with detailed instructions:
+
+[Corrective Labeling App for Rwanda](https://aasareansah.users.earthengine.app/view/corrective-labeling-app---rwanda)
+
+[Corrective Labeling App for Kenya](https://aasareansah.users.earthengine.app/view/corrective-labeling-app-kenya)
+
 
 
 
