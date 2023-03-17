@@ -72,7 +72,7 @@ This process might take minutes or hours, depending on the extent of the ROI.
 #### 3.4. Inference Status
 Once the Earth Engine export completes, re-run the `Inference_status` cell to check the progress on the prediction made.
 
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/20906703/225683323-f1c961ae-66aa-4959-8efe-fe8d0d54d847.png">
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/20906703/225683323-f1c961ae-66aa-4959-8efe-fe8d0d54d847.png">
 
 Note:
 - Obtaining input data: The amount of data to be exported by Earth Engine,
