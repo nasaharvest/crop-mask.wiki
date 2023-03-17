@@ -34,7 +34,7 @@ data_paths:
 ### 2. Inference configuration
 There are a few things needed when configuring the inference:
 - Trained model,
-- start and end date of the trained model, which is the map year to create. (e.g. 02/01/2020 to 02/01/2021), <!-- sits -->
+- start and end date of the trained model, which is the map year to create. (e.g. 02/01/2020 to 02/01/2021),
 - and the map's map's region of interest (ROI) to create.
 
 Note: The `New regions` button is used when configuring an ROI for the first time. Subsequently, the ROI configuration will be added to the `Available regions` once the inference run is completed.
