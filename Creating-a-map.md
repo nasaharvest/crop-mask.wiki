@@ -1,4 +1,4 @@
-The following instructions will guide you through the process of generating a cropland map using a trained model. 
+The following instructions will guide you through generating a cropland map using a trained model. 
 
 Prerequisite: Model Training
 
@@ -26,8 +26,8 @@ gcloud:
   bucket_preds: crop-mask-preds2               #prediction bucket
   bucket_preds_merged: crop-mask-preds-merged #merged prediction bucket
 data_paths:
-  raw_labels: raw                             #csv raw label 
-  metrics: models.json.                       #trained model
+  raw_labels: raw                              
+  metrics: models.json.                      
 ```
 </details>
 
@@ -35,9 +35,9 @@ data_paths:
 There are a few things needed when configuring the inference:
 - Trained model,
 - start and end date of the trained model, which is the map year to create. (e.g. 02/01/2020 to 02/01/2021), <!-- sits -->
-- and the region of interest (ROI) of the map to create.
+- and the map's map's region of interest (ROI) to create.
 
-Note: When configuring an ROI for the first time, the `New regions` button is used. Subsequently, the ROI configuration will be added to the `Available regions` once the inference run is completed.
+Note: The `New regions` button is used when configuring an ROI for the first time. Subsequently, the ROI configuration will be added to the `Available regions` once the inference run is completed.
 
 #### 2.1. Defining region of interest using a square or rectangle bounding box (bbox).
 An easy way to define a region of interest is using a bbox (either square or rectangle) as specified in the inference widget.
@@ -49,7 +49,7 @@ You can get a bbox (i.e. lat, lon or min_lat, min_lon, max_lat and max_lon) usin
 
 ### 3. Run (fast) inference
 
-This process made dense inference easy by using thousands of optimized trained models deployed on Google Cloud Run to make rapid predictions on thousands/millions pixels of satellite time series data.
+This process made dense inference easy by cloud computing using thousands of optimized trained models deployed on the Google Cloud Run service to predict thousands/millions of imagery pixels rapidly.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/20906703/225644510-44ddd835-0db4-448b-9484-7800fc91f660.png">
 
@@ -58,10 +58,8 @@ This process made dense inference easy by using thousands of optimized trained m
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/20906703/225644882-cde9eb43-1a31-4613-badf-8fb249bd2376.png">
 
 The Openmapflow Google Cloud architecture in the image above facilitates rapid predictions. A brief description of each component:
-- When the inference cell is runs, the Earth Engine export Earth observation data according to the inference configuration (within the ROI and time range) into the cloud data storage,
-<!-- - this export process triggers the Cloud Run service on which the optimized model is deployed. Within the Cloud Run, the optimized model is packaged into a TorchServe, which is deployed through a docker container into the Google Cloud Run. The Cloud Run is a way -->
-
-- this export process triggers the Cloud Run service in which an optimized model is packaged in a TorchServe and a Docker container. The Cloud Run multiplies the Docker container into thousands based on the number of data available for inference,
+- Running the inference cell activate the export of Earth observation data from Earth Engine according to the inference configuration (within the ROI and time range) into the cloud data storage,
+- this export process triggers some Cloud functions and the Cloud Run service in which an optimized model is packaged in a TorchServe and a Docker container. The Cloud Run service multiplies the Docker container into thousands based on the number of data available for inference,
 - once the Cloud Run makes the prediction, they are saved in the prediction data storage.
 
 #### 3.2. Earth Engine task manager
@@ -72,20 +70,35 @@ This process might take minutes or hours, depending on the extent of the ROI.
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/20906703/225680162-807fcb43-d806-4852-9319-0344fb0c903b.png">
 
 #### 3.4. Inference Status
-Once the export is completed, re-run the Inference_status cell to check the progress on the prediction made.
+Once the Earth Engine export completes, re-run the `Inference_status` cell to check the progress on the prediction made.
 
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/20906703/225683323-f1c961ae-66aa-4959-8efe-fe8d0d54d847.png">
 
-- Obtaining input data: The amount of data to be exported by Earth Engine
-- Input data available: Amount of data available for prediction
-- Prediction made: Amount of prediction data
+Note:
+- Obtaining input data: The amount of data to be exported by Earth Engine,
+- Input data available: Amount of data available for prediction,
+- Prediction made: Amount of prediction data.
 
 The amount of prediction made should equal the available data for prediction; therefore, the cell is run multiple times to ensure both are equal.
 
 #### 3.3. Google Cloud logging
 There are special cases when both numbers do not equal; this might be due to several issues. Therefore, tracking the inference logging on [gcloud console](https://console.cloud.google.com/logs/) is needed. This only gives an insight into what might be the cause. 
 
+### 4. Merge predictions into a map
+The predictions made are stored in the cloud storage bucket specified in `bucket_preds` of the `openmapflow.yaml` file. 
+The merging process includes the following:
+- Download predictions files from the cloud bucket
+- merge using GDAL
+- upload the merged map into the specified merge bucket `bucket_preds_merged`,
+- upload as Earth Engine  asset
+
+When creating a large map, merging on a computer/virtual machine with bigger memory space is advised using this [script](https://github.com/nasaharvest/openmapflow/blob/main/openmapflow/scripts/merging.sh).
+
+Resources:
+- Earth Engine: https://earthengine.google.com/
+- Cloud Run Service: https://cloud.google.com/run/docs/overview/what-is-cloud-run
+
 
 ### Tasks
-1. Create a map for this region of interest: http://bboxfinder.com/#0.382710,36.223349,0.481584,36.363420
-2. 
+Create a map for this region: https://bboxfinder.com/#-1.106400,34.604090,-0.970123,34.759272
+
